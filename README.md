@@ -1,2 +1,3 @@
 # git_test
-The test repository for git operation practice
+This is a test text for git test repository.
+
